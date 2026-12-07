@@ -1,0 +1,77 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Why Do We Test Software?",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Model-Driven Test Design",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Test Automation",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Putting Testing First",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Criteria-Based Test Design",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Input Space Partitioning",
+    "part": "Coverage Criteria"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Graph Coverage",
+    "part": "Coverage Criteria"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Logic Coverage",
+    "part": "Coverage Criteria"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Syntax-Based Testing",
+    "part": "Coverage Criteria"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Managing the Test Process",
+    "part": "Testing in Practice"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Writing Test Plans",
+    "part": "Testing in Practice"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Test Implementation",
+    "part": "Testing in Practice"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Regression Testing for Evolving Software",
+    "part": "Testing in Practice"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Writing Effective Test Oracles",
+    "part": "Testing in Practice"
+  },
+  {
+    "file": "chapters/criteria.md",
+    "title": "Criteria quick reference",
+    "part": "Reference"
+  }
+]
